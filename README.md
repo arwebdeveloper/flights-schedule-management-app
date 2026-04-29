@@ -1,2 +1,30 @@
-# flights-schedule-management-app
-A React + JavaScript flight schedule management app built for the Teleport Senior React Developer assessment. It uses Tailwind CSS, Ant Design, and react-window to provide a virtualized operations table with search, combined filters, inline editing, async save simulation, status toggles, and single or bulk delete actions.
+# Teleport Flight Schedule Management
+
+React + JavaScript implementation of the Teleport senior developer assessment.
+
+## Stack
+
+- React with Vite
+- Tailwind CSS
+- Ant Design
+- react-window for virtual scrolling
+
+## Setup
+
+```bash
+yarn install
+yarn dev
+```
+
+The dev server runs at `http://127.0.0.1:3000`.
+
+## Features
+
+- Virtualized flight schedule table
+- Search by flight number, origin, or destination
+- AND-combined filters for date range, operating days, status, AOC, and body type
+- Inline editing for STD, STA, start date, end date, and status
+- Simulated async save with row loading state and failure rollback
+- Immediate Active/Inactive status toggle
+- Single-row delete and multi-select bulk delete
+- Local JSON data management with no backend
